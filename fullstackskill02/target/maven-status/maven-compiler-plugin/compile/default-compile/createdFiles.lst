@@ -1,0 +1,13 @@
+com\inventory\HibernateInventory\App.class
+com\inventory\demo\package-info.class
+com\inventory\main\package-info.class
+com\inventory\loader\ProductDataLoader.class
+com\inventory\util\package-info.class
+com\inventory\demo\HQLDemo.class
+com\inventory\entity\package-info.class
+com\inventory\dao\package-info.class
+com\inventory\dao\ProductDAO.class
+com\inventory\entity\Product.class
+com\inventory\loader\package-info.class
+com\inventory\main\App.class
+com\inventory\util\HibernateUtil.class
